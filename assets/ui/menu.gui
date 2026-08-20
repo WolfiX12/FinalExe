@@ -1,0 +1,45 @@
+MainScreen
+{
+    setView false
+
+    Frame Main
+    {
+        setView false
+
+        Image Background
+        {
+            setView false
+
+            texture "assets/BG.png"
+
+            position 50% 50%
+            size 100% 100%
+        }
+
+         Image Title
+                {
+                    setView false
+
+                    texture "assets/uis/title.png"
+
+                    position 15% 15%
+                    size 35% 35%
+
+         }
+
+        Button Play
+        {
+            setView false
+
+            position 10% 93%
+            size 20% 15%
+
+            aspect 2.5:1
+
+            texture "assets/uis/play.png"
+        }
+
+
+    }
+}
+
